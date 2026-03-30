@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "cosmetic-dentistry",
+    "category": "Cosmetic",
+    "seo": {
+      "title": "Cosmetic Dentistry in Kathmandu",
+      "description": "Enhance your smile with safe cosmetic dentistry at Bharosa Dental Care, including whitening, veneers, and smile design.",
+      "keywords": ["cosmetic dentistry kathmandu", "teeth whitening", "veneers", "smile design nepal"],
+      "ogImage": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Cosmetic Dentistry",
+    "description": "Refine your smile with custom cosmetic treatments designed to improve shape, shade, and confidence.",
+    "heroImage": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Our cosmetic dentistry plans are personalized around your facial profile, bite, and oral health. We focus on naturally beautiful outcomes using minimally invasive techniques and modern digital planning.",
+    "process": [
+      {
+        "title": "Smile Assessment",
+        "desc": "We evaluate tooth shape, alignment, color, and gum line to define your smile goals."
+      },
+      {
+        "title": "Digital Planning",
+        "desc": "A treatment map is created with shade matching and design previews before procedures begin."
+      },
+      {
+        "title": "Precision Treatment",
+        "desc": "Whitening, bonding, or veneers are done with attention to symmetry and comfort."
+      },
+      {
+        "title": "Final Polish",
+        "desc": "We refine finish and provide maintenance guidance to preserve your new smile."
+      }
+    ],
+    "details": "Depending on your case, we combine conservative contouring, professional whitening, composite bonding, and veneer options to achieve long-lasting aesthetic improvements while preserving natural tooth structure.",
+    "benefits": [{"text": "Noticeably brighter and balanced smile", "icon": "Smile"}, {"text": "Natural look matched to your facial features", "icon": "Leaf"}, {"text": "Minimally invasive treatment options", "icon": "Zap"}, {"text": "Improved confidence in photos and social settings", "icon": "Heart"}],
+    "gallery": ["https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1583912267550-d4bcddca7eaa?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "Is cosmetic dentistry painful?", "a": "Most procedures are minimally invasive and comfortable. We use gentle techniques and local anesthesia when needed."},
+      {"q": "How long do results last?", "a": "With proper care and regular follow-ups, cosmetic results can last for years. Longevity depends on the treatment type and lifestyle habits."},
+      {"q": "Can I combine treatments in one plan?", "a": "Yes. Many patients combine whitening, contouring, and bonding in a phased smile makeover plan."}
+    ],
+    "cta": {"title": "Ready for a Smile Upgrade?", "description": "Book a cosmetic consultation and get a personalized treatment plan from our specialists."}
+  },
+  {
+    "slug": "dental-cleaning",
+    "category": "Preventive",
+    "seo": {
+      "title": "Professional Dental Cleaning",
+      "description": "Protect your gums and teeth with routine scaling and polishing at Bharosa Dental Care.",
+      "keywords": ["dental cleaning", "scaling polishing", "gum care", "preventive dentistry"],
+      "ogImage": "https://images.unsplash.com/photo-1609840112855-9a6f4f9b9f9d?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Dental Cleaning",
+    "description": "Prevent cavities and gum disease with professional scaling, polishing, and hygiene care.",
+    "heroImage": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Routine cleaning removes plaque and tartar that brushing alone cannot eliminate. Our hygiene sessions are gentle, effective, and tailored for sensitive teeth and gums.",
+    "process": [
+      {"title": "Gum Health Check", "desc": "We examine gum condition and identify areas with buildup or inflammation."},
+      {"title": "Ultrasonic Scaling", "desc": "Hard deposits are removed carefully using modern ultrasonic instruments."},
+      {"title": "Polishing", "desc": "Surface stains are reduced and teeth are polished for a cleaner finish."},
+      {"title": "Home-Care Guidance", "desc": "You receive practical hygiene tips and a recall schedule for prevention."}
+    ],
+    "details": "This treatment lowers risk of cavities, gum infection, and bad breath. For patients with early gum concerns, we may recommend deeper cleaning intervals and targeted maintenance.",
+    "benefits": [{"text": "Fresher breath and cleaner mouth feel", "icon": "Wind"}, {"text": "Reduced gum bleeding and inflammation", "icon": "Shield"}, {"text": "Lower risk of long-term dental issues", "icon": "CheckCircle"}, {"text": "Healthier smile with minimal downtime", "icon": "Smile"}],
+    "gallery": ["https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1604709178681-82325c04f8bd?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1643297654416-0576f50d7f81?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1609840112855-9a6f4f9b9f9d?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "How often should I get cleaning done?", "a": "Most patients benefit from cleaning every 6 months, though some need more frequent visits."},
+      {"q": "Will cleaning damage enamel?", "a": "No. Professional cleaning is safe and performed with controlled techniques designed to protect enamel."},
+      {"q": "Can I eat immediately after cleaning?", "a": "Yes, but if fluoride is applied, we may ask you to wait around 30 minutes."}
+    ],
+    "cta": {"title": "Keep Your Smile Healthy", "description": "Schedule your preventive cleaning and avoid expensive future treatments."}
+  },
+  {
+    "slug": "orthodontic-treatment",
+    "category": "Orthodontic",
+    "seo": {
+      "title": "Orthodontic Treatment and Braces",
+      "description": "Align your teeth with braces or clear aligners using personalized orthodontic treatment plans.",
+      "keywords": ["orthodontic treatment", "braces", "clear aligners", "invisalign style treatment"],
+      "ogImage": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Orthodontic Treatment",
+    "description": "Straighten your teeth and improve bite function with braces or clear aligners.",
+    "heroImage": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Orthodontic care improves smile aesthetics and chewing balance. We treat crowding, spacing, crossbite, and deep bite issues with clear planning and regular progress checks.",
+    "process": [
+      {"title": "Bite Analysis", "desc": "We analyze jaw relation, spacing, and alignment using clinical and digital records."},
+      {"title": "Treatment Selection", "desc": "You choose between braces and aligner-based plans based on complexity and lifestyle."},
+      {"title": "Active Alignment", "desc": "Gradual tooth movement is monitored through scheduled adjustment visits."},
+      {"title": "Retention", "desc": "After alignment, retainers help maintain your final result long-term."}
+    ],
+    "details": "Orthodontic correction can reduce uneven wear and improve oral hygiene by making teeth easier to clean. Treatment duration varies by complexity and compliance.",
+    "benefits": [{"text": "Straighter and more balanced smile", "icon": "Smile"}, {"text": "Improved bite comfort and chewing", "icon": "Utensils"}, {"text": "Better long-term oral hygiene", "icon": "CheckCircle"}, {"text": "Custom options for teens and adults", "icon": "Users"}],
+    "gallery": ["https://images.unsplash.com/photo-1514996550219-62672472d03b?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1593022356769-11f762e25ed9?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "Are clear aligners as effective as braces?", "a": "For many mild to moderate cases, yes. More complex bite issues may still require braces."},
+      {"q": "How long does orthodontic treatment take?", "a": "Commonly 12 to 24 months, depending on case complexity and consistency with appointments."},
+      {"q": "Will treatment affect speech?", "a": "Some temporary adjustment is normal, especially in the first days with aligners."}
+    ],
+    "cta": {"title": "Start Your Alignment Journey", "description": "Book an orthodontic consultation and get a clear timeline for your smile goals."}
+  },
+  {
+    "slug": "teeth-whitening",
+    "category": "Cosmetic",
+    "seo": {
+      "title": "Professional Teeth Whitening in Kathmandu",
+      "description": "Get a brighter smile with professional whitening treatment at Bharosa Dental Care.",
+      "keywords": ["teeth whitening", "professional whitening", "bright smile", "teeth bleaching"],
+      "ogImage": "https://images.unsplash.com/photo-1607613774457-dfb93e6a37e6?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Teeth Whitening",
+    "description": "Brighten your smile with professional whitening treatments for a radiant, confidence-boosting look.",
+    "heroImage": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Our professional whitening uses advanced bleaching gels and techniques to lift discoloration safely. Results are immediate and long-lasting compared to home treatments.",
+    "process": [
+      {"title": "Shade Assessment", "desc": "We document your current tooth color and discuss desired whiteness levels."},
+      {"title": "Protective Application", "desc": "Gum protection is applied to safely isolate teeth during the whitening process."},
+      {"title": "Whitening Gel", "desc": "Professional-grade gel is applied and activated with light to bleach discoloration."},
+      {"title": "Touch-Up Plan", "desc": "You receive take-home trays and guidance for maintaining your new brightness."}
+    ],
+    "details": "Professional whitening can achieve 5-8 shade improvement depending on initial staining. Results typically last 6-12 months with good habits.",
+    "benefits": [{"text": "Noticeably whiter teeth in one visit", "icon": "Sparkles"}, {"text": "Safe professional treatment with gum protection", "icon": "Shield"}, {"text": "Long-lasting results with proper maintenance", "icon": "Lock"}, {"text": "Boosted confidence and smile appeal", "icon": "Heart"}],
+    "gallery": ["https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1577368896665-50a20e86c389?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1606840837239-c5a1a4a07af7?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "Is professional whitening safe?", "a": "Yes, our professional whitening is safe and much stronger than over-the-counter products."},
+      {"q": "How long does whitening last?", "a": "Results typically last 6-12 months depending on diet and habits. Touch-ups can extend longevity."},
+      {"q": "Will whitening hurt my teeth?", "a": "Some temporary sensitivity is possible, but we use protective barriers and desensitizing products."}
+    ],
+    "cta": {"title": "Brighten Your Smile Today", "description": "Get professional whitening and leave with a noticeably brighter smile."}
+  },
+  {
+    "slug": "root-canal-treatment",
+    "category": "Restorative",
+    "seo": {
+      "title": "Root Canal Treatment in Kathmandu",
+      "description": "Save your tooth with expert root canal treatment at Bharosa Dental Care.",
+      "keywords": ["root canal", "endodontic treatment", "save tooth", "tooth pain relief"],
+      "ogImage": "https://images.unsplash.com/photo-1587854692152-cbe660dbde0b?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Root Canal Treatment",
+    "description": "Save an infected or damaged tooth with precise root canal therapy and restoration.",
+    "heroImage": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Root canal treatment removes infected or inflamed tissue from inside the tooth, relieving pain and preserving the natural tooth structure.",
+    "process": [
+      {"title": "Diagnosis", "desc": "X-rays and clinical tests help us confirm the tooth's condition and treatment need."},
+      {"title": "Anesthesia", "desc": "Local anesthesia ensures complete comfort during the procedure."},
+      {"title": "Cleaning", "desc": "Infected tissue is carefully removed and the root canal is cleaned and shaped."},
+      {"title": "Filling and Restoration", "desc": "The canal is sealed with biocompatible material and the tooth is restored with a crown."}
+    ],
+    "details": "Modern root canal treatment is painless and has a high success rate. Most teeth can function normally for many years after proper treatment.",
+    "benefits": [{"text": "Relief from severe tooth pain", "icon": "TrendingUp"}, {"text": "Saves your natural tooth", "icon": "Heart"}, {"text": "Prevents tooth extraction", "icon": "Ban"}, {"text": "Allows normal chewing and biting", "icon": "Utensils"}],
+    "gallery": ["https://images.unsplash.com/photo-1587854692152-cbe660dbde0b?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1609840112855-9a6f4f9b9f9d?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1628840042765-356cda07f308?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "Is root canal treatment painful?", "a": "No, modern techniques and anesthesia make the procedure painless. It relieves pain caused by infection."},
+      {"q": "How long does treatment take?", "a": "Treatment typically takes 1-2 visits depending on complexity and tooth location."},
+      {"q": "Will I need a crown after?", "a": "Yes, a crown protects the treated tooth and restores full function and strength."}
+    ],
+    "cta": {"title": "Save Your Tooth Today", "description": "Get expert root canal treatment and relief from tooth pain."}
+  },
+  {
+    "slug": "dental-implants",
+    "category": "Restorative",
+    "seo": {
+      "title": "Dental Implants in Kathmandu",
+      "description": "Replace missing teeth with permanent dental implants at Bharosa Dental Care.",
+      "keywords": ["dental implants", "tooth replacement", "implant surgery", "permanent teeth"],
+      "ogImage": "https://images.unsplash.com/photo-1609840112856-f4ae5aa8dc82?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Dental Implants",
+    "description": "Replace missing teeth with permanent implants that look, feel, and function like natural teeth.",
+    "heroImage": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Dental implants are the most advanced solution for missing teeth. They integrate with your jawbone to provide stability and longevity unmatched by other replacements.",
+    "process": [
+      {"title": "Planning and Imaging", "desc": "3D imaging helps us plan optimal implant placement for your jawbone structure."},
+      {"title": "Implant Placement", "desc": "A titanium implant is surgically placed into the jawbone under local anesthesia."},
+      {"title": "Osseointegration", "desc": "The implant bonds with bone over 3-6 months, creating a strong foundation."},
+      {"title": "Crown Attachment", "desc": "A custom crown is attached to the implant, completing your smile."}
+    ],
+    "details": "Implants prevent bone loss and maintain facial structure. They are independent, so they don't affect adjacent teeth.",
+    "benefits": [{"text": "Permanent tooth replacement", "icon": "Award"}, {"text": "Looks and feels like natural teeth", "icon": "Smile"}, {"text": "Prevents jawbone deterioration", "icon": "Shield"}, {"text": "Full chewing function restored", "icon": "Utensils"}],
+    "gallery": ["https://images.unsplash.com/photo-1609840112856-f4ae5aa8dc82?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1628840042765-356cda07f308?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "How long do implants last?", "a": "With proper care, implants can last 20+ years or even a lifetime."},
+      {"q": "Is implant surgery complicated?", "a": "Modern implant placement is a routine surgical procedure with high success rates and minimal complications."},
+      {"q": "Can anyone get implants?", "a": "Most people are candidates if they have adequate jawbone, though bone grafting can help some patients."}
+    ],
+    "cta": {"title": "Restore Your Complete Smile", "description": "Get a consultation for dental implants and permanent tooth replacement."}
+  },
+  {
+    "slug": "fillings-crowns",
+    "category": "Restorative",
+    "seo": {
+      "title": "Dental Fillings and Crowns in Kathmandu",
+      "description": "Restore damaged teeth with durable fillings and crowns at Bharosa Dental Care.",
+      "keywords": ["dental fillings", "tooth crowns", "cavity filling", "tooth restoration"],
+      "ogImage": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Fillings & Crowns",
+    "description": "Restore cavities and damaged teeth with tooth-colored fillings and natural-looking crowns.",
+    "heroImage": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Modern fillings and crowns combine strength with aesthetics, restoring tooth function and appearance seamlessly.",
+    "process": [
+      {"title": "Assessment", "desc": "We examine the tooth and determine whether a filling or crown is appropriate."},
+      {"title": "Preparation", "desc": "The damaged area is cleaned and prepared for restoration material."},
+      {"title": "Restoration", "desc": "Composite or porcelain material is precisely placed and shaped to match your tooth."},
+      {"title": "Finishing", "desc": "The restoration is polished and adjusted for a natural fit and appearance."}
+    ],
+    "details": "Tooth-colored fillings blend seamlessly with your natural teeth. Crowns provide stronger restoration for heavily damaged teeth.",
+    "benefits": [{"text": "Restores tooth function and strength", "icon": "Zap"}, {"text": "Natural-looking aesthetic results", "icon": "Leaf"}, {"text": "Prevents further tooth decay", "icon": "Shield"}, {"text": "Comfortable and quick procedure", "icon": "Zap"}],
+    "gallery": ["https://images.unsplash.com/photo-1586348943529-beaae6c28db9?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1628840042765-356cda07f308?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1609840112855-9a6f4f9b9f9d?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "How long do fillings last?", "a": "Composite fillings typically last 5-10 years with proper care and good oral hygiene."},
+      {"q": "Is the procedure painful?", "a": "No, local anesthesia ensures the procedure is completely comfortable."},
+      {"q": "Why would I need a crown instead of a filling?", "a": "Crowns are used for larger restorations or when a tooth needs stronger reinforcement."}
+    ],
+    "cta": {"title": "Restore Your Smile", "description": "Get fillings or crowns and restore your tooth's strength and appearance."}
+  },
+  {
+    "slug": "dentures-bridges",
+    "category": "Restorative",
+    "seo": {
+      "title": "Dentures and Bridges in Kathmandu",
+      "description": "Replace multiple missing teeth with dentures and bridges at Bharosa Dental Care.",
+      "keywords": ["dentures", "dental bridges", "missing teeth", "tooth replacement"],
+      "ogImage": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Dentures & Bridges",
+    "description": "Replace multiple missing teeth with custom dentures or bridges for a complete, natural-looking smile.",
+    "heroImage": "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Dentures and bridges are effective solutions for replacing multiple missing teeth, restoring function and confidence.",
+    "process": [
+      {"title": "Evaluation", "desc": "We assess your dental condition and discuss denture or bridge options best suited for you."},
+      {"title": "Impressions", "desc": "Detailed impressions are taken to ensure a custom fit that matches your existing teeth."},
+      {"title": "Fabrication", "desc": "Your denture or bridge is custom-made in our lab to precise specifications."},
+      {"title": "Fitting and Adjustment", "desc": "We fit your restoration and make adjustments for comfort and proper bite."}
+    ],
+    "details": "Dentures and bridges maintain facial support and prevent remaining teeth from shifting. Proper care ensures longevity.",
+    "benefits": [{"text": "Replaces multiple missing teeth", "icon": "Award"}, {"text": "Prevents remaining tooth shifting", "icon": "Lock"}, {"text": "Maintains facial structure", "icon": "User"}, {"text": "Restores chewing and speaking ability", "icon": "Utensils"}],
+    "gallery": ["https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1628840042765-356cda07f308?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1609840112855-9a6f4f9b9f9d?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "How long does it take to get dentures?", "a": "Complete dentures typically take 2-4 weeks from initial consultation to final delivery."},
+      {"q": "Are dentures comfortable?", "a": "Custom-made dentures fit well and become comfortable quickly with a short adjustment period."},
+      {"q": "How do I care for my dentures?", "a": "Dentures should be cleaned daily with a soft-bristle brush and stored in water when not worn."}
+    ],
+    "cta": {"title": "Restore Your Complete Dentition", "description": "Get custom dentures or bridges and enjoy a confident smile again."}
+  },
+  {
+    "slug": "pediatric-dentistry",
+    "category": "Pediatric",
+    "seo": {
+      "title": "Pediatric Dentistry in Kathmandu",
+      "description": "Gentle dental care for children at Bharosa Dental Care with a kid-friendly environment.",
+      "keywords": ["pediatric dentistry", "children's dental care", "kid dentist", "baby teeth care"],
+      "ogImage": "https://images.unsplash.com/photo-1632525256519-d68d142e2ba2?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Pediatric Dentistry",
+    "description": "Specialized, gentle dental care for children in a comfortable, kid-friendly environment.",
+    "heroImage": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Our pediatric specialists are trained to treat children's unique dental needs with patience and compassion, building positive dental habits.",
+    "process": [
+      {"title": "Welcome Appointment", "desc": "Your child meets the dentist in a comfortable setting with minimal anxiety."},
+      {"title": "Gentle Examination", "desc": "We assess baby teeth, permanent tooth development, and any concerns."},
+      {"title": "Preventive Care", "desc": "Fluoride treatments and sealants help protect developing teeth from decay."},
+      {"title": "Education", "desc": "We teach children proper brushing and flossing techniques for lifelong habits."}
+    ],
+    "details": "Regular pediatric checkups ensure healthy development of permanent teeth and establish good oral hygiene routines early.",
+    "benefits": [{"text": "Early detection of dental issues", "icon": "AlertCircle"}, {"text": "Prevention of cavities in baby teeth", "icon": "Shield"}, {"text": "Positive dental experiences for children", "icon": "Smile"}, {"text": "Guidance for healthy permanent teeth development", "icon": "TrendingUp"}],
+    "gallery": ["https://images.unsplash.com/photo-1632525256519-d68d142e2ba2?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1604709178681-82325c04f8bd?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "When should my child visit the dentist?", "a": "Children should have their first checkup by age 1 or when their first tooth appears."},
+      {"q": "Why do baby teeth matter if they fall out?", "a": "Baby teeth hold space for permanent teeth and affect development and proper chewing."},
+      {"q": "Are X-rays safe for children?", "a": "Yes, pediatric X-rays use minimal radiation and are safe for monitoring development."}
+    ],
+    "cta": {"title": "Start Your Child's Dental Journey", "description": "Schedule your child's first visit and establish a foundation for healthy teeth."}
+  },
+  {
+    "slug": "gum-treatment",
+    "category": "Periodontal",
+    "seo": {
+      "title": "Gum Treatment and Periodontal Care",
+      "description": "Treat gum disease and prevent tooth loss with expert periodontal care.",
+      "keywords": ["gum treatment", "periodontal disease", "gum disease", "gum recession"],
+      "ogImage": "https://images.unsplash.com/photo-1612548403247-c908caf5f2bf?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Gum Treatment",
+    "description": "Treat gum disease and prevent tooth loss with comprehensive periodontal therapy.",
+    "heroImage": "https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Healthy gums are essential for healthy teeth. We treat gingivitis and periodontitis to restore gum health and prevent complications.",
+    "process": [
+      {"title": "Assessment", "desc": "We evaluate gum health, pocket depth, and bone levels using advanced diagnostics."},
+      {"title": "Scaling and Root Planing", "desc": "Deep cleaning removes tartar and bacteria below the gum line."},
+      {"title": "Medication", "desc": "Antimicrobial treatments help control infection and promote healing."},
+      {"title": "Maintenance", "desc": "Regular follow-ups and professional cleanings maintain gum health long-term."}
+    ],
+    "details": "Early treatment prevents advanced bone loss and tooth loss. Gum health supports overall health and wellness.",
+    "benefits": [{"text": "Stops gum bleeding and swelling", "icon": "CheckCircle"}, {"text": "Prevents tooth loss", "icon": "Shield"}, {"text": "Reduces infection risk", "icon": "Heart"}, {"text": "Improves overall oral health", "icon": "Smile"}],
+    "gallery": ["https://images.unsplash.com/photo-1612548403247-c908caf5f2bf?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1604709178681-82325c04f8bd?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1609840112855-9a6f4f9b9f9d?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "What causes gum disease?", "a": "Poor oral hygiene, smoking, genetics, and hormonal changes are common risk factors."},
+      {"q": "Can gum disease be reversed?", "a": "Early gingivitis can be reversed with proper treatment and improved hygiene. Advanced periodontitis requires ongoing management."},
+      {"q": "Is gum disease treatment painful?", "a": "We use local anesthesia to ensure comfort during deep cleaning procedures."}
+    ],
+    "cta": {"title": "Protect Your Gum Health", "description": "Get expert gum treatment and prevent tooth loss from periodontal disease."}
+  },
+  {
+    "slug": "emergency-dental-care",
+    "category": "Emergency",
+    "seo": {
+      "title": "Emergency Dental Care in Kathmandu",
+      "description": "Get immediate relief from tooth pain and dental emergencies at Bharosa Dental Care.",
+      "keywords": ["emergency dental", "tooth pain relief", "dental emergency", "urgent care dentist"],
+      "ogImage": "https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Emergency Dental Care",
+    "description": "Fast relief from tooth pain and urgent dental emergencies with immediate professional treatment.",
+    "heroImage": "https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Dental emergencies require prompt attention to prevent complications and severe pain. We provide immediate care when you need it most.",
+    "process": [
+      {"title": "Urgent Appointment", "desc": "We prioritize emergency cases and fit you in for immediate evaluation."},
+      {"title": "Pain Relief", "desc": "Treatment focuses on stopping pain and stabilizing the tooth."},
+      {"title": "Diagnosis", "desc": "We identify the underlying cause and treatment options available."},
+      {"title": "Follow-up Plan", "desc": "A plan is made for definitive treatment or referral if needed."}
+    ],
+    "details": "Common emergencies include severe pain, trauma, broken teeth, and infections. Early intervention prevents complications.",
+    "benefits": [{"text": "Fast pain relief", "icon": "Zap"}, {"text": "Prevention of tooth loss", "icon": "Shield"}, {"text": "Infection control", "icon": "CheckCircle"}, {"text": "Peace of mind in crisis", "icon": "Heart"}],
+    "gallery": ["https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1587854692152-cbe660dbde0b?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "What qualifies as a dental emergency?", "a": "Severe pain, swelling, knocked-out teeth, broken teeth, and infections are emergencies."},
+      {"q": "What should I do if a tooth is knocked out?", "a": "Keep the tooth moist, avoid touching the root, and get to us within 30 minutes for best results."},
+      {"q": "Do you have emergency hours?", "a": "We prioritize emergency cases during regular hours and can arrange urgent appointments when needed."}
+    ],
+    "cta": {"title": "Get Emergency Relief", "description": "Call immediately for emergency dental care and pain relief."}
+  },
+  {
+    "slug": "oral-checkups",
+    "category": "Preventive",
+    "seo": {
+      "title": "Oral Checkups and Dental Exams",
+      "description": "Stay proactive with regular oral checkups and comprehensive dental exams.",
+      "keywords": ["oral checkup", "dental exam", "teeth examination", "preventive care"],
+      "ogImage": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1600&q=80"
+    },
+    "title": "Oral Checkups",
+    "description": "Regular comprehensive oral exams detect problems early and maintain your optimal dental health.",
+    "heroImage": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1800&q=80",
+    "overview": "Preventive oral checkups catch dental issues before they become serious. Regular exams are the foundation of good dental health.",
+    "process": [
+      {"title": "Visual Assessment", "desc": "We examine all teeth, gums, and oral tissues for signs of disease or decay."},
+      {"title": "X-Ray Analysis", "desc": "Digital X-rays reveal issues not visible to the eye, including early cavities."},
+      {"title": "Oral Cancer Screening", "desc": "We check for signs of oral cancer during every comprehensive examination."},
+      {"title": "Education and Plan", "desc": "We discuss findings and create a personalized prevention and treatment plan."}
+    ],
+    "details": "Regular checkups every 6 months help maintain oral health and catch problems early when they're easier and cheaper to treat.",
+    "benefits": [{"text": "Early detection of cavities and disease", "icon": "AlertCircle"}, {"text": "Prevention of serious dental problems", "icon": "Shield"}, {"text": "Detection of oral cancer early", "icon": "Stethoscope"}, {"text": "Lower long-term dental costs", "icon": "TrendingDown"}],
+    "gallery": ["https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1604709178681-82325c04f8bd?auto=format&fit=crop&w=1200&q=80", "https://images.unsplash.com/photo-1609840112855-9a6f4f9b9f9d?auto=format&fit=crop&w=1200&q=80"],
+    "faqs": [
+      {"q": "How often should I have checkups?", "a": "We recommend checkups every 6 months for most people. Some may need more frequent visits based on risk."},
+      {"q": "What happens during a checkup?", "a": "We examine your teeth and gums, may take X-rays, screen for cancer, and discuss your oral health."},
+      {"q": "Is a checkup the same as cleaning?", "a": "No, checkups are exams. Cleaning is a separate preventive treatment usually done at the same visit."}
+    ],
+    "cta": {"title": "Schedule Your Checkup", "description": "Book a comprehensive oral exam and stay proactive about your dental health."}
+  }
+]
