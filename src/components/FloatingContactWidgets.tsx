@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { useEffect } from "react";
+import Script from "next/script";
 
 declare global {
   interface Window {
@@ -18,41 +19,25 @@ const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
 
 export default function FloatingContactWidgets() {
   useEffect(() => {
-    const initializeWidget = () => {
-      if (typeof window.GrwWidgetLoader === "function") {
-        window.GrwWidgetLoader();
-      }
-    };
-
-    const initializeWithRetry = (attempt = 0) => {
-      if (typeof window.GrwWidgetLoader === "function") {
-        window.GrwWidgetLoader();
-        return;
-      }
-
-      if (attempt < 20) {
-        window.setTimeout(() => initializeWithRetry(attempt + 1), 150);
-      }
-    };
-
-    const existingScript = document.querySelector<HTMLScriptElement>(
-      'script[src="https://grwapi.net/widget.min.js"]'
-    );
-
-    if (existingScript) {
-      initializeWithRetry();
-      return;
+    // If the window loader is already available, trigger it manually inside useEffect
+    // This handles client-side transitions and re-renders where the Script is already loaded.
+    if (typeof window.GrwWidgetLoader === "function") {
+      window.GrwWidgetLoader();
     }
-
-    const script = document.createElement("script");
-    script.src = "https://grwapi.net/widget.min.js";
-    script.async = true;
-    script.onload = initializeWidget;
-    document.body.appendChild(script);
   }, []);
 
   return (
-    <div className="floating-contact-widgets pointer-events-none fixed bottom-4 left-4 z-40 flex flex-col items-start gap-2 transition-opacity duration-200 sm:bottom-6 sm:left-6">
+    <>
+      <Script 
+        src="https://grwapi.net/widget.min.js" 
+        strategy="lazyOnload" 
+        onLoad={() => {
+          if (typeof window.GrwWidgetLoader === "function") {
+            window.GrwWidgetLoader();
+          }
+        }} 
+      />
+      <div className="floating-contact-widgets pointer-events-none fixed bottom-4 left-4 z-40 flex flex-col items-start gap-2 transition-opacity duration-200 sm:bottom-6 sm:left-6">
       <motion.div
         className="pointer-events-auto"
         animate={{ y: [0, -6, 0] }}
@@ -92,5 +77,6 @@ export default function FloatingContactWidgets() {
         </div>
       </div>
     </div>
+    </>
   );
 }

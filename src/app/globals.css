@@ -146,3 +146,23 @@ body {
   background-clip: text;
 }
 
+
+/* Hide review-widget.net watermark */
+a[href*="review-widget.net"] {
+  display: none !important;
+}
+.review-widget_net .grw-net-logo-simple {
+  display: none !important;
+}
+
+/* Force hide the review widget watermark */
+[class^="review-widget_net"] a[href*="review-widget.net"],
+.grw-net-logo-simple,
+.grw-net-comment-top-logo {
+  display: none !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  position: absolute !important;
+  z-index: -9999 !important;
+}

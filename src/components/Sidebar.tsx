@@ -69,8 +69,8 @@ export default function SideMenu({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex h-full flex-col">
-          <div className="flex items-center justify-between border-b border-border p-4">
-            <div className="flex items-center gap-3">
+          <div className="flex items-start justify-between border-b border-border p-4">
+            <div className="flex items-start gap-3">
               <Image
                 src="/logoMahalaxmidental.png"
                 alt="Bharosa Dental Care"
@@ -78,9 +78,9 @@ export default function SideMenu({
                 height={40}
                 className="h-10 w-10 rounded-full border border-border bg-white p-1"
               />
-              <div>
-                <p className="text-sm font-bold text-secondary">Bharosa Dental Care</p>
-                <p className="text-xs text-text-muted">Navigation</p>
+              <div className="pt-0.5">
+                <p className="text-sm font-bold leading-tight text-secondary">Bharosa Dental Care</p>
+                <p className="mt-0.5 text-xs leading-tight text-text-muted">Navigation</p>
               </div>
             </div>
             <button

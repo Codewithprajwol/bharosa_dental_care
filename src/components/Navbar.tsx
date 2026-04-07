@@ -68,7 +68,7 @@ export default function Navbar() {
               <span className="flex h-14 w-14 items-center justify-center overflow-hidden rounded-full transition-transform group-hover:scale-110">
                 <Image
                   src="/bharosadental.png"
-                  alt="Bharosa Dental Care Logo"
+                  alt="MultiSpeciality Dental Care Logo"
                   width={56}
                   height={56}
                   className="h-14 w-14 object-contain"
